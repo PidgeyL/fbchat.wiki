@@ -12,6 +12,6 @@
 | fb_dtsg					| `<facebook digest>`	| str	|
 | ttstamp					| `<ttstamp>`		| str	|
 |						|			|	|
-| messages[user_ids][`<user ID>`][offset]	| <offset>		| int	|
-| messages[user_ids][`<user ID>`][limit]	| <amount>		| int	|
-| messages[user_ids][`<user ID>`][timestamp]	| <timestamp>		| str	|
+| messages[user_ids][`<user ID>`][offset]	| `<offset>`		| int	|
+| messages[user_ids][`<user ID>`][limit]	| `<amount>`		| int	|
+| messages[user_ids][`<user ID>`][timestamp]	| `<timestamp>`		| str	|
